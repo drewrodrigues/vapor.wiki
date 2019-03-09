@@ -1,5 +1,6 @@
 Welcome to the vapor wiki!
 # Vapor
+[Naming Conventions](https://github.com/thesimpledev/vapor/wiki/Naming-Conventions)
 
 ## Features
 
@@ -8,29 +9,6 @@ Welcome to the vapor wiki!
   * Game info
   * User info
 * Dark theme
-
-
-## Folders
-
-* Components
-  * Component name: ProudCamelCase
-  * File name: camelCase
-  * User Profile Parent Component handles API calls on load
-
-* Style
-  * Singular camelCase
-  * Dark colors
-
-* Reducers
-  * Pluralized camelCase
-
-* Actions
-  * Singular camelCase
-    * Keywords: receive, remove
-
-* API Util
-  * Singular camelCase
-    * Keywords: get, create, delete, update
 
 ## Tasks
 
