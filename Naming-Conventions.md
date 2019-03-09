@@ -1,4 +1,4 @@
-## Folders/Files Naming Conventions
+## Naming Conventions
 
 * Components
   * Component name: ProudCamelCase
