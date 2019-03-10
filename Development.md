@@ -3,6 +3,9 @@
 #### Install dependencies for client :
 * `npm run client-install`
 
+### APIS
+* [Steam](https://steamcommunity.com/dev)
+
 ### Server
 * Development **`npm run server`**
   * Runs nodemon to watch for changes
