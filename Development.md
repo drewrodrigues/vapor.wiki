@@ -1,6 +1,6 @@
 (_run the following commands from project root folder_)
-## Installation
-### Install dependencies for client :
+### Installation
+#### Install dependencies for client :
 * `npm run client-install`
 
 ### Server
