@@ -5,6 +5,7 @@
 
 ### APIS
 * [Steam](https://steamcommunity.com/dev)
+* [IGDB](https://api-docs.igdb.com/)
 
 ### Server
 * Development **`npm run server`**
