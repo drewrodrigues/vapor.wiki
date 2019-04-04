@@ -7,6 +7,10 @@
 * [Steam](https://steamcommunity.com/dev)
 * [IGDB](https://api-docs.igdb.com/)
 
+### DB
+username: vapor
+pw: G:4_cynpm9uJ2Hc
+
 ### Server
 * Development **`npm run server`**
   * Runs nodemon to watch for changes
